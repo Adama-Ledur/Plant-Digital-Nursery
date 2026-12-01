@@ -1,0 +1,116 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body{
+    display: grid;
+    grid-template-columns: 1fr 50vw 22.5vw 1fr;
+    grid-template-areas:
+        't t t t'
+        '. l r .';
+}
+
+
+.pageIntroduction{
+    width: 72.5vw;
+    position: absolute;
+    bottom: 36%;
+}
+
+.spaces{
+    height: 1rem;
+    width: 100%;
+}
+
+#leftSide{
+    grid-area: l;
+    position: relative;
+    top: 21vh;
+}
+
+#rightSide{
+    height: 7vh;
+    grid-area: r;
+    margin-left: 1rem;
+    position: relative;
+    top: 21vh;
+}
+
+#heroBanner{
+    grid-area: t;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+
+#heroMenu{
+    height: 10vh;
+    width: 100vw;
+    background-color: #074E00;
+}
+
+#heroGotoPage{
+    height: 5vh;
+    /*L'application de flex sur le parent de cet objet
+      a entrainé sa disparition de l'affichage. Pour resoudre cela, j'ai ajouté un width*/
+    width: 100vw;
+    background-color: #0A6E01;
+}
+
+#heroIllustration{
+    height: 28vh;
+    
+    /*L'application de flex sur le parent de cet objet
+      a entrainé sa disparition de l'affichage. Pour resoudre cela, j'ai ajouté un width*/
+    width: 100vw;
+    background-color: #0F9002;
+}
+
+
+#heroOffer{
+    height: 25vh;
+    background-color: #14B504;
+}
+
+#heroShareMenu {
+    height: 5vh;
+    background-color: #16DB00;
+}
+
+#heroGotoSection{
+    height: 5vh;
+    background-color: #57FC45;
+}
+
+#pageDescription{
+    height: 30vh;
+    background-color: #5F3300;
+}
+
+#stepNumber{
+    height: 7.5vh;
+    background-color: #9E0000;
+}
+
+#stepIllustration{
+    height: 45vh;
+    background-color: #BE0101;
+}
+
+#stepDescription{
+    height: 10vh;
+    background-color: #F90303;
+}
+
+#authorPresentation{
+    height: 7vh;
+    background-color: #27EFCE;
+}
+
+#contentRating{
+    height: 7vh;
+    background-color: #EF27BA;
+}
