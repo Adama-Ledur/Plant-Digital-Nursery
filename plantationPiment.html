@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="fr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width; initial-scale=1.0">
+        <title>Plant Digital Nursery</title>
+        <link rel=stylesheet href="css/style.css">
+    </head>
+    <body>
+        <!-- CREATION OF THE HERO OF THE WEBSITE -->
+        <header id="heroBanner">
+            <div id="heroMenu">
+                <div class="logoPlantNursery">
+                    <img src="images/digitalPlantNurseryIdentity/greenBackgroundLogo.webp" alt="logo">
+                    <div id="logoLabel">
+                        <p id="logoLabelTop">PLANT</p>
+                        <p id="logoLabelBottom">DIGITAL NURSERY</p>
+                    </div>
+                </div>
+                <nav class="navBar">
+                    <form class="searchArea">
+                        <input id="searchAreaInput" placeholder="Chercher">
+                        <button class="searchAreaButton" type="submit">
+                            <svg  viewBox="0 0 17 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M11.8153 10.3439C12.6061 9.2673 13.0732 7.9382 13.0732 6.5C13.0732 2.91015 10.163 0 6.57318 0C2.98333 0 0.0731812 2.91015 0.0731812 6.5C0.0731812 10.0899 2.98333 13 6.57318 13C8.01176 13 9.3412 12.5327 10.4179 11.7415L10.4171 11.7422C10.4466 11.7822 10.4794 11.8204 10.5156 11.8566L14.3661 15.7071C14.7566 16.0976 15.3898 16.0976 15.7803 15.7071C16.1708 15.3166 16.1708 14.6834 15.7803 14.2929L11.9298 10.4424C11.8936 10.4062 11.8553 10.3734 11.8153 10.3439ZM12.0732 6.5C12.0732 9.53757 9.61075 12 6.57318 12C3.53561 12 1.07318 9.53757 1.07318 6.5C1.07318 3.46243 3.53561 1 6.57318 1C9.61075 1 12.0732 3.46243 12.0732 6.5Z" fill="black"></path>
+                            </svg>
+                        </button> <!-- le code SVG de la loupe de recherche -->
+                    </form>
+                    <button class="button faqButton">FAQ</button>
+                    <button class="button aboutUsButton">?</button>
+                    <button class="button mainAction">Se connecter</button>
+                </nav>
+            </div>
+            <nav id="heroGotoPage"></nav>
+            <div id="heroIllustration"></div>
+            <div class="pageIntroduction">
+                <p id="heroOffer">REALISER UNE CULTURE DE PIMENT<br>Passer de la pépinière au répiquage</p>
+                <div id="heroShareMenu">
+                    <button class="shareButton mainAction"> Télécharger PDF</button>
+                    <button class="shareButton">
+                        <svg  xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" height="24px" width="24px" fill="#3F7D3C">
+                            <path d="M17,22q-1.25,0-2.13-0.88T14,19q0-0.15 0.08-0.7L7.05,14.2q-0.4,0.38-0.93,0.59T5,15q-1.25,0-2.13-0.88T2,12T2.88,9.88T5,9Q5.6,9 6.13,9.21T7.05,9.8l7.03-4.1q-0.05-0.18-0.06-0.34T14,5q0-1.25 0.88-2.13T17,2t2.13,0.88T20,5T19.13,7.13T17,8q-0.6,0-1.13-0.21T14.95,7.2L7.93,11.3q0.05,0.18 0.06,0.34T8,12T7.99,12.36T7.93,12.7l7.03,4.1q0.4-0.38 0.92-0.59T17,16q1.25,0 2.13,0.88T20,19t-0.88,2.13T17,22Zm0-2q0.43,0 0.71-0.29Q18,19.43 18,19t-0.29-0.71T17,18t-0.71,0.29T16,19t0.29,0.71T17,20ZM5,13q0.43,0 0.71-0.29Q6,12.43 6,12T5.71,11.29T5,11q-0.42,0-0.71,0.29T4,12t0.29,0.71T5,13ZM17.71,5.71Q18,5.43 18,5T17.71,4.29T17,4T16.29,4.29T16,5t0.29,0.71T17,6t0.71-0.29ZM17,19ZM5,12ZM17,5Z"/>
+                        </svg>Partager
+                    </button>
+                    <button class="shareButton"><img src="https://www.gstatic.com/images/branding/searchlogo/ico/favicon.ico"> Définir comme source préférée sur Google</button>
+                </div>
+                <div class="spaces"><!-- SPACE --></div>
+                <nav id="heroGotoSection">
+                    <ul>
+                        <li><a href=#preparationDeLaCulture style="text-decoration:none; color: #1F4D2B;">Préparation de la culture</a></li>
+                        <li><a href=#repiquage style="text-decoration:none; color: #1F4D2B;">Répiquage</a></li>
+                        <li><a href=#entretienDeLaCulture style="text-decoration:none; color: #1F4D2B;">Entretien de la culture</a></li>
+                        <li><a href=#recolte style="text-decoration:none; color: #1F4D2B;">Récolte</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </header>
+        
+        <!-- CREATION OF THE PAGE'S MAIN CONTENT LAYOUT-->
+        <section id="leftSide">
+            <div class="spaces"><!-- SPACE --></div>
+            <div id="pageDescription" class="simpleText"><p>
+                Le piment est un ingrédient très apprécié dans les cuisines pour son goût épicé. Il est produit par une plante légumière appartenant à la famille des solanaceae. Originaire  d’Amérique, cette plante est adaptée aux aux conditions tropicales et sub-tropicales, ce qui explique bien sa présence dans les quatre coins du monde dont la Côte d’Ivoire. Bien qu'elle puisse être cultivée toute l'année, sa culture en Côte d'Ivoire est généralement pluviale.<br>Ce blog présente l’itinéraire technique de la mise en place d’une pépinière de piment pour un meilleur rendement.
+                </p>
+            </div>
+            <div class="spaces"><!-- SPACE --></div>
+            <div id="preparationDeLaCulture" class="stepPresentation">
+                <div class="step">
+                    <p class="index">1</p>
+                    <div class="stepTitle">
+                        <h1 class="mainTitle">Préparation de la culture</h1>
+                    </div>
+                </div>
+                <div class="videoClip">
+
+                </div>
+                <div class="stepDescription">
+                    <h2 class="secondaryTitle">Travail du sol</h2>
+                    <p>Deux semaines avant la plantation, effectuer un labour de 20 à 30 cm de profondeur pour rendre le sol meuble et favoriser l’infiltration de l’eau</p>
+                </div>
+            </div>
+            <div class="spaces"><!-- SPACE --></div>
+            <div class="stepPresentation">
+                <div class="step">
+                    <p class="index">1</p>
+                    <div class="stepTitle">
+                        <h1 class="mainTitle">Préparation de la culture</h1>
+                    </div>
+                </div>
+                <div class="videoClip">
+
+                </div>
+                <div class="stepDescription">
+                    <h2 class="secondaryTitle">Travail du sol</h2>
+                    <p>Après le labour, mêler de la fumure organique au sol.</p>
+                </div>
+            </div>
+            <div class="spaces"><!-- SPACE --></div>
+            <div id="repiquage" class="stepPresentation">
+                <div class="step">
+                    <p class="index">1</p>
+                    <div class="stepTitle">
+                        <h1 class="mainTitle">Répiquage</h1>
+                    </div>
+                </div>
+                <video controls class="videoClip">
+                    <source src="videos/repiquagePiment.mp4"/>
+                </video>
+                <div class="stepDescription">
+                    <h2 class="secondaryTitle">Récommendations</h2>
+                    <ul>
+                        <li class="simpleText">Répiquer un après-midi.</li>
+                        <li class="simpleText">Arroser les plantules avant l'arrosage</li>
+                        <li class="simpleText">Répiquer à une profondeur de 3 à 4 cm</li>
+                        <li class="simpleText">Arroser les plantules juste après répiquage</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="spaces"><!-- SPACE --></div>
+            <div id="entretienDeLaCulture" class="stepPresentation">
+                <div class="step">
+                    <p class="index">2</p>
+                    <div class="stepTitle">
+                        <h1 class="mainTitle">Entretien de la culture</h1>
+                    </div>
+                </div>
+                <div class="videoClip">
+
+                </div>
+                <div class="stepDescription">
+                    <h2 class="secondaryTitle">Pratiques d'entretien</h2>
+                    <ul class="simpleText">
+                        <li>Sarclo-buttage</li>
+                        <li>Irrigation</li>
+                        <li>Protection phytosanitaire</li>
+                        <li>Fertilisation</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="spaces"><!-- SPACE --></div>
+            <div id="recolte" class="stepPresentation">
+                <div class="step">
+                    <p class="index">3</p>
+                    <div class="stepTitle">
+                        <h1 class="mainTitle">Recolte</h1>
+                    </div>
+                </div>
+                <div class="videoClip">
+
+                </div>
+                <div class="stepDescription">
+                    <h2 class="secondaryTitle">Pratiques</h2>
+                    <p class="simpleText">La récolte commence 2 à 3 mois après la plantation selon la variété. Elle dure 3 à 4 mois, voire plus.</p>
+                </div>
+            </div>
+        </section>
+        <aside id="rightSide">
+            <div>
+                <div class="spaces"><!-- SPACE --></div>
+                <div id="authorPresentation">
+                    <div id="authorPhotograph">
+                        <!-- AUTHOR PHOTOGRAPH -->
+                    </div>
+                    <div id="authorInformation">
+                        <div>
+                            <p class="smallText">Ecrit par:<p>
+                        </div>
+                        <div>
+                            <p id="authorName" class="simpleText">Adama Konate, AGRITECH</p>
+                        </div>
+                        <div>
+                            <p class="smallText">Spécialiste IOT</p>
+                        </div>
+                    </div>
+                </div>
+                <div id="contentRating">
+                    <div>
+                        <p class="simpleText">Co-auteurs</p>
+                        <p class="simpleText">25</p>
+                    </div>
+                    <div>
+                        <p class="simpleText">Mis à jour le:</p>
+                        <p class="simpleText">Décembre 06, 2026</p>
+                    </div>
+                    <div>
+                        <p class="simpleText">Vues</p>
+                        <p class="simpleText">1 000 005</p>
+                    </div>
+                </div>
+            </div>
+        </aside>
+        <footer id="footer">
+        
+        </footer>
+    </body>
+</html>

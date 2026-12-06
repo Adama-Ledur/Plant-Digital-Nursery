@@ -1,44 +1,352 @@
 <!DOCTYPE html>
-<html>
+<html lang="fr">
     <head>
         <meta charset="utf-8">
-        <meta name="viewport" content="width=device-width initial-scale=1.0">
+        <meta name="viewport" content="width=device-width; initial-scale=1.0">
         <title>Plant Digital Nursery</title>
         <link rel=stylesheet href="css/style.css">
     </head>
     <body>
         <!-- CREATION OF THE HERO OF THE WEBSITE -->
         <header id="heroBanner">
-            <nav id="heroMenu"></nav>
+            <div id="heroMenu">
+                <div class="logoPlantNursery">
+                    <img src="images/digitalPlantNurseryIdentity/greenBackgroundLogo.webp" alt="logo">
+                    <div id="logoLabel">
+                        <p id="logoLabelTop">PLANT</p>
+                        <p id="logoLabelBottom">DIGITAL NURSERY</p>
+                    </div>
+                </div>
+                <nav class="navBar">
+                    <form class="searchArea">
+                        <input id="searchAreaInput" placeholder="Chercher">
+                        <button class="searchAreaButton" type="submit">
+                            <svg  viewBox="0 0 17 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M11.8153 10.3439C12.6061 9.2673 13.0732 7.9382 13.0732 6.5C13.0732 2.91015 10.163 0 6.57318 0C2.98333 0 0.0731812 2.91015 0.0731812 6.5C0.0731812 10.0899 2.98333 13 6.57318 13C8.01176 13 9.3412 12.5327 10.4179 11.7415L10.4171 11.7422C10.4466 11.7822 10.4794 11.8204 10.5156 11.8566L14.3661 15.7071C14.7566 16.0976 15.3898 16.0976 15.7803 15.7071C16.1708 15.3166 16.1708 14.6834 15.7803 14.2929L11.9298 10.4424C11.8936 10.4062 11.8553 10.3734 11.8153 10.3439ZM12.0732 6.5C12.0732 9.53757 9.61075 12 6.57318 12C3.53561 12 1.07318 9.53757 1.07318 6.5C1.07318 3.46243 3.53561 1 6.57318 1C9.61075 1 12.0732 3.46243 12.0732 6.5Z" fill="black"></path>
+                            </svg>
+                        </button> <!-- le code SVG de la loupe de recherche -->
+                    </form>
+                    <button class="button faqButton">FAQ</button>
+                    <button class="button aboutUsButton">?</button>
+                    <button class="button mainAction">Se connecter</button>
+                </nav>
+            </div>
             <nav id="heroGotoPage"></nav>
             <div id="heroIllustration"></div>
             <div class="pageIntroduction">
-                <div id="heroOffer"></div>
-                <div id="heroShareMenu"></div>
-                <div id="heroGotoSection"></div>
+                <p id="heroOffer">Comment réaliser une pépinière de piment ?</p>
+                <div id="heroShareMenu">
+                    <button class="shareButton mainAction"> Télécharger PDF</button>
+                    <button class="shareButton">
+                        <svg  xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" height="24px" width="24px" fill="#3F7D3C">
+                            <path d="M17,22q-1.25,0-2.13-0.88T14,19q0-0.15 0.08-0.7L7.05,14.2q-0.4,0.38-0.93,0.59T5,15q-1.25,0-2.13-0.88T2,12T2.88,9.88T5,9Q5.6,9 6.13,9.21T7.05,9.8l7.03-4.1q-0.05-0.18-0.06-0.34T14,5q0-1.25 0.88-2.13T17,2t2.13,0.88T20,5T19.13,7.13T17,8q-0.6,0-1.13-0.21T14.95,7.2L7.93,11.3q0.05,0.18 0.06,0.34T8,12T7.99,12.36T7.93,12.7l7.03,4.1q0.4-0.38 0.92-0.59T17,16q1.25,0 2.13,0.88T20,19t-0.88,2.13T17,22Zm0-2q0.43,0 0.71-0.29Q18,19.43 18,19t-0.29-0.71T17,18t-0.71,0.29T16,19t0.29,0.71T17,20ZM5,13q0.43,0 0.71-0.29Q6,12.43 6,12T5.71,11.29T5,11q-0.42,0-0.71,0.29T4,12t0.29,0.71T5,13ZM17.71,5.71Q18,5.43 18,5T17.71,4.29T17,4T16.29,4.29T16,5t0.29,0.71T17,6t0.71-0.29ZM17,19ZM5,12ZM17,5Z"/>
+                        </svg>Partager
+                    </button>
+                    <button class="shareButton"><img src="https://www.gstatic.com/images/branding/searchlogo/ico/favicon.ico"> Définir comme source préférée sur Google</button>
+                </div>
+                <div class="spaces"><!-- SPACE --></div>
+                <nav id="heroGotoSection">
+                    <ul>
+                        <li><a href=#materielTechnique style="text-decoration:none; color: #1F4D2B;">Matériel technique</a></li>
+                        <li><a href=#intrants style="text-decoration:none; color: #1F4D2B;">Intrants</a></li>
+                        <li><a href=#preparationDeLaPepiniere style="text-decoration:none; color: #1F4D2B;">Préparation de la pépinière</a></li>
+                        <li><a href=#installationDeLaPepiniere style="text-decoration:none; color: #1F4D2B;">Installation de la pépinière</a></li>
+                        <li><a href=#entretenirLaPepiniere style="text-decoration:none; color: #1F4D2B;">Entretien de la pépinière</a></li>
+                    </ul>
+                </nav>
             </div>
         </header>
         
         <!-- CREATION OF THE PAGE'S MAIN CONTENT LAYOUT-->
         <section id="leftSide">
-            <div class="spaces"><!-- space --></div>
+            <div class="spaces"><!-- SPACE --></div>
             <div>
-                <div id="pageDescription"></div>
-                <div class="spaces"><!-- space --></div>
-                <div class="stepPresentation">
-                    <div id="stepNumber"></div>
-                    <div id="stepIllustration"></div>
-                    <div id="stepDescription"></div>
+                <div id="pageDescription" class="simpleText"><p>
+                    Le piment est un ingrédient très apprécié dans les cuisines pour son goût épicé. Il est produit par une plante légumière appartenant à la famille des solanaceae. Originaire  d’Amérique, cette plante est adaptée aux aux conditions tropicales et sub-tropicales, ce qui explique bien sa présence dans les quatre coins du monde dont la Côte d’Ivoire. Bien qu'elle puisse être cultivée toute l'année, sa culture en Côte d'Ivoire est généralement pluviale.<br>Ce blog présente l’itinéraire technique de la mise en place d’une pépinière de piment pour un meilleur rendement.
+                    </p></div>
+                <div class="spaces"><!-- SPACE --></div>
+                <div id="materielTechnique" class="stepPresentation">
+                    <div class="step">
+                        <p class="index">0</p>
+                        <div class="stepTitle">
+                            <h1 class="mainTitle">Matériel technique</h1>
+                        </div>
+                    </div>
+                    <div class="stepIllustration">
+                        <div class="gridItem">
+                            <img class= "toolIllustration" src="images/daba.webp" alt="daba">
+                            <div class="index imageOrderBox">
+                                <p>a</p>
+                            </div>
+                        </div>
+                        <div class="gridItem">
+                            <img class= "toolIllustration" src="images/brouette.webp" alt="brouettePelle">
+                            <div class="index imageOrderBox">
+                                <p>b</p>
+                            </div>
+                        </div>
+                        <div class="gridItem">
+                            <img class= "toolIllustration" src="images/tamis.webp" alt="tamis">
+                            <div class="index imageOrderBox">
+                                <p>c</p>
+                            </div>
+                        </div>
+                        <div class="gridItem">
+                            <img class= "toolIllustration" src="images/arrosoir.webp" alt="arrosoir">
+                            <div class="index imageOrderBox">
+                                <p>d</p>
+                            </div>
+                        </div>          
+                    </div>
+                    <div class="stepDescription">
+                        <h2 class="mainTitle">Les outils</h2>
+                        <ul class="simpleText">
+                            <li>Une daba pour extraire le substrat (la terre)</li>
+                            <li>Une brouette et une pelle pour recolter le substrat</li>
+                            <li>Un tamis pour éliminer les élements grossiers du substrat</li>
+                            <li>Un arrosoir pour distribuer l'eau de façon rationnelle</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="spaces"><!-- SPACE --></div>
+                <div id="intrants" class="stepPresentation">
+                    <div class="step">
+                        <p class="index">0</p>
+                        <div class="stepTitle">
+                            <h1 class="mainTitle">Intrants</h1>
+                        </div>
+                    </div>
+                    <div class="stepIllustration">
+                        <div class="gridItem">
+                            <img class= "toolIllustration" src="images/carbogran.webp" alt="carbogran">
+                            <div class="index imageOrderBox">
+                                <p>a</p>
+                            </div>
+                        </div>
+                        <div class="gridItem">
+                            <img class= "toolIllustration" src="images/mancomax.webp" alt="mancomax">
+                            <div class="index imageOrderBox">
+                                <p>b</p>
+                            </div>
+                        </div>
+                        <div class="gridItem">
+                            <img class= "toolIllustration" src="images/fumure.webp" alt="fumure">
+                            <div class="index imageOrderBox">
+                                <p>c</p>
+                            </div>
+                        </div>
+                        <div class="gridItem">
+                            <img class= "toolIllustration" src="images/piment.webp" alt="piment">
+                            <div class="index imageOrderBox">
+                                <p>d</p>
+                            </div>
+                        </div>          
+                    </div>
+                    <div class="stepDescription">
+                        <ul class="simpleText">
+                            <li>Un insecticide pour lutter contre les insectes ravageurs</li>
+                            <li>Du carbofuran pour désinfecter les planches</li>
+                            <li>De l'engrais NPK 10 18 18 ou de la fumure organique (compost ou fumier bien décomposé) pour fertiliser le sol</li>
+                            <li>Des semences pour concrétiser la pépinière</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="spaces"><!-- SPACE --></div>
+            <div id="preparationDeLaPepiniere" class="stepPresentation">
+                <div class="step">
+                    <p class="index">1</p>
+                    <div class="stepTitle">
+                        <h1 class="mainTitle">Préparation de la pépinière</h1>
+                    </div>
+                </div>
+                <div class="videoClip">
+
+                </div>
+                <div class="stepDescription">
+                    <h2 class="secondaryTitle">Où installer la pépinière ?</h2>
+                    <p class="simpleText">La pépinière doit être installée :</p>
+                    <ul class="simpleText">
+                        <li>près d'un point d'eau <a>[1]</a></li>
+                        <li>non loin de la parcelle à répiquer <a>[1]</a><a>[2]</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="spaces"><!-- SPACE --></div>
+            <div class="stepPresentation">
+                <div class="step">
+                    <p class="index">1</p>
+                    <div class="stepTitle">
+                        <h1 class="mainTitle">Préparation de la pépinière</h1>
+                    </div>
+                </div>
+                <div class="videoClip">
+                    <img id="typesSol" src="images/typesSol.jpg">
+                </div>
+                <div class="stepDescription">
+                    <h2 class="secondaryTitle">Quel substrat utiliser ?</h2>
+                    <p class="simpleText">Le sol adapté pour la culture du piment est:</p>
+                    <ul class="simpleText">
+                        <li>un sol de type argilo-sableux <a>[1]</a></li>
+                        <li>Un sol drainant <a>[1]</a><a>[2]</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="spaces"><!-- SPACE --></div>
+            <div class="stepPresentation">
+                <div class="step">
+                    <p class="index">1</p>
+                    <div class="stepTitle">
+                        <h1 class="mainTitle">Préparation de la pépinière</h1>
+                    </div>
+                </div>
+                <video class="videoClip" controls>
+                    <source src="videos/FaireUnePLANCHEDeCulture.mp4"/>
+                </video>
+                <div class="stepDescription">
+                    <h2 class="secondaryTitle">Confectionner le germoir</h2>
+                    <p>Le germoir est constitué de planches 1 m de large. Tout le volume des planches doit être
+rempli d'un sol argilo-sableux.</p>
+                </div>
+            </div>
+            <div class="spaces"><!-- SPACE --></div>
+            <div class="stepPresentation">
+                <div class="step">
+                    <p class="index">1</p>
+                    <div class="stepTitle">
+                        <h1 class="mainTitle">Préparation de la pépinière</h1>
+                    </div>
+                </div>
+                <img class="videoClip" src="images/smallScaleNursery.webp" alt="ombrière">
+                <div class="stepDescription">
+                    <h2 class="secondaryTitle">Prevoir une ombrière</h2>
+                    <p class="simpleText">L'ombrière servira à doser correctement la lumière.</p>
+                </div>
+            </div>
+            <div class="spaces"><!-- SPACE --></div>
+            <div id="installationDeLaPepiniere" class="stepPresentation">
+                <div class="step">
+                    <p class="index">2</p>
+                    <div class="stepTitle">
+                        <h1 class="mainTitle">Installation de la pépinière</h1>
+                    </div>
+                </div>
+                <div class="videoClip">
+
+                </div>
+                <div class="stepDescription">
+                    <h2 class="secondaryTitle">Procéder au semis</h2>
+                    <ol class="simpleText">
+                        <li>Semer en lignes distantes de 10 cm en mettant 2 à
+3 graines tous les 5 cm.</li>
+                        <li> Couvrir les graines d’une légère
+couche de terre.</li>
+                        <li>Déposer sur la planche des palmes désinfectées par
+pulvérisation d’un mélange de fongicide et d’insecticide</li>
+                        <li>Arroser immédiatement.</li>
+                    </ol>
+                </div>
+            </div>
+            <div class="spaces"><!-- SPACE --></div>
+            <div id="entretenirLaPepiniere" class="stepPresentation">
+                <div class="step">
+                    <p class="index">3</p>
+                    <div class="stepTitle">
+                        <h1 class="mainTitle">Entretien de la pépinière</h1>
+                    </div>
+                </div>
+                <video class="videoClip" controls>
+                    <source src="videos/faireUneOmbriere.mp4"/>
+                </video>
+                <div class="stepDescription">
+                    <h2 class="secondaryTitle">Pratiques</h2>
+                    <p class="simpleText">Construire l'ombrière trois (3) jours après le semis</p>
+                </div>
+            </div>
+            <div class="spaces"><!-- SPACE --></div>
+            <div id="entretenirLaPepiniere" class="stepPresentation">
+                <div class="step">
+                    <p class="index">3</p>
+                    <div class="stepTitle">
+                        <h1 class="mainTitle">Entretien de la pépinière</h1>
+                    </div>
+                </div>
+                <video class="videoClip" controls>
+                    <source src="videos/entretientSarclageBinage.mp4"/>
+                </video>
+                <div class="stepDescription">
+                    <h2 class="secondaryTitle">Pratiques</h2>
+                    <p class="simpleText">Enlever les mauvaises herbes et remuer la terre.</p>
+                </div>
+            </div>
+            <div class="spaces"><!-- SPACE --></div>
+            <div id="entretenirLaPepiniere" class="stepPresentation">
+                <div class="step">
+                    <p class="index">3</p>
+                    <div class="stepTitle">
+                        <h1 class="mainTitle">Entretien de la pépinière</h1>
+                    </div>
+                </div>
+                <video class="videoClip" controls>
+                    <source src="videos/entretientSarclageBinage.mp4"/>
+                </video>
+                <div class="stepDescription">
+                    <h2 class="secondaryTitle">Pratiques</h2>
+                    <p class="simpleText">Traiter si besoin à l'aide de fongicide et d'insecticide</p>
+                </div>
+            </div>
+            <div class="spaces"><!-- SPACE --></div>
+            <div id="entretenirLaPepiniere" class="stepPresentation">
+                <div class="step">
+                    <p class="index">3</p>
+                    <div class="stepTitle">
+                        <h1 class="mainTitle">Entretien de la pépinière</h1>
+                    </div>
+                </div>
+                <video class="videoClip" controls>
+                    <source src="videos/entretientSarclageBinage.mp4"/>
+                </video>
+                <div class="stepDescription">
+                    <h2 class="secondaryTitle">Pratiques</h2>
+                    <p class="simpleText">Enlever progressivement l’ombrage à partir du quinzième (15e) jour</p>
                 </div>
             </div>
         </section>
-        <section id="rightSide">
+        <aside id="rightSide">
             <div>
-                <div class="spaces"><!-- space --></div>
-                <div id="authorPresentation"></div>
-                <div id="contentRating"></div>
+                <div class="spaces"><!-- SPACE --></div>
+                <div id="authorPresentation">
+                    <div id="authorPhotograph">
+                        <!-- AUTHOR PHOTOGRAPH -->
+                    </div>
+                    <div id="authorInformation">
+                        <div>
+                            <p class="smallText">Ecrit par:<p>
+                        </div>
+                        <div>
+                            <p id="authorName" class="simpleText">Adama Konate, AGRITECH</p>
+                        </div>
+                        <div>
+                            <p class="smallText">Spécialiste IOT</p>
+                        </div>
+                    </div>
+                </div>
+                <div id="contentRating">
+                    <div>
+                        <p class="simpleText">Co-auteurs</p>
+                        <p class="simpleText">25</p>
+                    </div>
+                    <div>
+                        <p class="simpleText">Mis à jour le:</p>
+                        <p class="simpleText">Décembre 06, 2026</p>
+                    </div>
+                    <div>
+                        <p class="simpleText">Vues</p>
+                        <p class="simpleText">1 000 005</p>
+                    </div>
+                </div>
             </div>
-        </section>
+        </aside>
         <footer id="footer">
         
         </footer>
