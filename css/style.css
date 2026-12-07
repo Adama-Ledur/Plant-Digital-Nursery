@@ -183,7 +183,7 @@ button{
 #heroIllustration{
     height: 31.25vh;
     width: 100vw;
-    background-image: linear-gradient(rgba(0, 0, 0, 0.8)), url(../images/heroCover/img_4525.webp);
+    background-image: linear-gradient(rgba(0, 0, 0, 0.8), rgba(0, 0, 0, 0.8)), url(../images/heroCover/img_4525.webp);
     background-blend-mode: soft-light;
     background-repeat: no-repeat;
     background-position: center;
@@ -406,4 +406,24 @@ button{
 
 .videoClip{
     width: 100%;
+}
+
+.revealStep{
+    /* initial state and transition set-up*/
+    opacity: 0;
+    transform: translateY(50px);
+    transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+}
+
+/*final state*/
+.revealStep.is-visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+@media(prefered-reduced-motion: reduce){
+    .reveal-card{
+        transition: none; /* instant appearance */
+        transform: none; /* Don't slide up, just fade or appear */
+    }
 }
